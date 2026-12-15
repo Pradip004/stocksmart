@@ -75,12 +75,7 @@ stocksmart/
 ## 7. Installation Instructions
 
 ```bash
-# 1. Install backend dependencies
-cd server
-npm install
-
-# 2. Install frontend dependencies
-cd ../client
+# Install frontend and backend dependencies from the repository root
 npm install
 ```
 
