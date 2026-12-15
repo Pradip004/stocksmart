@@ -252,6 +252,6 @@ Executed automated acceptance suites against `MongoMemoryReplSet` (`cd server &&
 
 ## 21. Vercel Deployment Notes
 
-`vercel.json` and `api/index.js` configure Vercel to build `client/dist` and route `/api/*` to the Express serverless handler. In the Vercel project settings, set **Root Directory** to the repository root (`.` / leave it blank), not `client`. The install and build commands in `vercel.json`, and the serverless function in `api/`, are relative to the repository root; setting the root to `client` makes Vercel look for `client/server/package.json` and excludes the API/server files.
+`vercel.json` and `api/index.js` configure Vercel to build the frontend into the repository-root `dist/` directory and route `/api/*` to the Express serverless handler. In the Vercel project settings, set **Root Directory** to the repository root (`.` / leave it blank), not `client`. The build command and serverless function in `api/` are relative to the repository root; setting the root to `client` excludes the API/server files.
 
 Configure `MONGODB_URI` (a cloud MongoDB Atlas replica-set URI) and `JWT_SECRET` (plus optional `ADMIN_*` and `CLIENT_ORIGIN`) in Vercel Project Environment Variables before deploying.
